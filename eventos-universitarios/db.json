@@ -1,0 +1,104 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "titulo": "Congreso de Inteligencia Artificial",
+      "descripcion": "Conferencia sobre tendencias en IA generativa.",
+      "tipo": "Conferencia",
+      "fecha": "2025-06-10",
+      "hora": "09:00",
+      "lugar": "Auditorio Principal",
+      "capacidad": 200,
+      "ponente": "Dr. Juan Pérez"
+    },
+    {
+      "id": "2",
+      "titulo": "Taller de React Avanzado",
+      "descripcion": "Hooks, context y testing.",
+      "tipo": "Taller",
+      "fecha": "2025-06-15",
+      "hora": "14:00",
+      "lugar": "Laboratorio 3",
+      "capacidad": 30,
+      "ponente": "Ing. María López"
+    },
+    {
+      "id": "3",
+      "titulo": "Seminario de Ciberseguridad",
+      "descripcion": "Buenas prácticas y OWASP Top 10.",
+      "tipo": "Seminario",
+      "fecha": "2025-06-20",
+      "hora": "10:00",
+      "lugar": "Sala B",
+      "capacidad": 80,
+      "ponente": "Mg. Carlos Ruiz"
+    },
+    {
+      "titulo": "Comunicaciones ",
+      "descripcion": "Curso General para todas las carreras",
+      "tipo": "Taller",
+      "fecha": "2026-12-14",
+      "hora": "10:30",
+      "lugar": "Lima",
+      "capacidad": "5",
+      "ponente": "WilEdy",
+      "id": "y-4SCpqmiHQ"
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "nombre": "Ana Torres",
+      "email": "ana.torres@correo.com",
+      "tipo": "Estudiante",
+      "codigo": "2021001"
+    },
+    {
+      "id": "2",
+      "nombre": "Luis Ramírez",
+      "email": "luis.ramirez@correo.com",
+      "tipo": "Docente",
+      "codigo": "D002"
+    },
+    {
+      "nombre": "wilmar",
+      "email": "wil@gmail.com",
+      "tipo": "Estudiante",
+      "codigo": "C001",
+      "id": "5qBIIc-j9_w"
+    }
+  ],
+  "inscripciones": [
+    {
+      "id": "1",
+      "eventoId": 1,
+      "participanteId": 1,
+      "fechaInscripcion": "2025-05-01"
+    },
+    {
+      "eventoId": 1,
+      "participanteId": 1,
+      "fechaInscripcion": "2026-12-10",
+      "id": "q4CHMKssVzE"
+    },
+    {
+      "eventoId": 1,
+      "participanteId": 2,
+      "fechaInscripcion": "2026-12-10",
+      "id": "n1iGt6pqHWc"
+    },
+    {
+      "eventoId": 1,
+      "participanteId": 2,
+      "fechaInscripcion": "2026-12-10",
+      "id": "ITr6U651TPk"
+    },
+    {
+      "eventoId": 1,
+      "participanteId": 1,
+      "fechaInscripcion": "2026-12-10",
+      "id": "NFdLD88wm0E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
